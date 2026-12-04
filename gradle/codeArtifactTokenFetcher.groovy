@@ -38,7 +38,7 @@ if (!matcher.matches()) {
 String domain = matcher.group(1)
 String domainOwner = matcher.group(2)
 String region = matcher.group(3)
-String profile = (providers.gradleProperty('codeArtifactProfile').orNull ?: System.getenv('AWS_PROFILE')) ?: 'fusionauth-svc'
+String profile = providers.gradleProperty('codeArtifactProfile').orNull ?: 'fusionauth-svc'
 long bufferSeconds = 1800
 
 Path cacheDir = Paths.get(System.getProperty('user.home'), '.cache', 'code_artifact', domain)
