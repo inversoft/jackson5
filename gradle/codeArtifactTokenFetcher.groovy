@@ -22,7 +22,7 @@ import java.util.concurrent.TimeUnit
 //   gradle.codeArtifactToken           - a Provider of the token, valid for both (they share a domain)
 //
 // Optional Gradle properties:
-//   codeArtifactProfile - AWS profile to use (defaults to AWS_PROFILE, then 'fusionauth-svc')
+//   codeArtifactProfile - AWS profile to use (defaults to 'fusionauth-svc')
 
 gradle.ext.codeArtifactMavenCentralUrl = 'https://fusionauth-svc-752443094709.d.codeartifact.us-west-2.amazonaws.com/maven/maven-central-cache/'
 gradle.ext.codeArtifactPublishUrl = 'https://fusionauth-svc-752443094709.d.codeartifact.us-west-2.amazonaws.com/maven/fusionauth/'
