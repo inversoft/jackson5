@@ -40,7 +40,7 @@ jobs:
       - name: set aws credentials
         uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
         with:
-          role-to-assume: arn:aws:iam::752443094709:role/gha-jackson5
+          role-to-assume: arn:aws:iam::752443094709:role/gha-inversoft-jackson5
           role-session-name: aws-auth-action
           aws-region: us-west-2
 
